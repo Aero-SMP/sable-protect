@@ -1,3 +1,15 @@
+> **Deprecated for Aero SMP development**
+>
+> **Server** · [ASMP_Server](https://github.com/Aero-SMP/ASMP_Server) · `mods/sableprotect/`
+>
+> Submit new features, fixes and upstream merges to the unified repository for the affected side. For unfinished work, create a branch there, carry over the changes and link the original commit or pull request. Preserve author credit, test results and outstanding review notes.
+>
+> The unified repositories are private. Contact the Aero SMP maintainers for contributor access. This notice applies only to Aero SMP development.
+>
+> This repository is archived for its history and earlier releases.
+
+---
+
 # Sable Protect
 
 Server-side claim and protection for [Sable](https://github.com/RyanHCode/Sable) airships on NeoForge 1.21.1.
